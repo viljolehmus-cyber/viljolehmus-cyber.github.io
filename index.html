@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tulossa pian</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #ffffff;
+      font-family: 'Inter', sans-serif;
+    }
+    .container {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    p {
+      font-size: 1rem;
+      font-weight: 500;
+      color: #333;
+    }
+    .smiley {
+      width: 22px;
+      height: 22px;
+      flex-shrink: 0;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <p>Nettisivu ei ole</p>
+    <svg class="smiley" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="50" cy="50" r="46" fill="none" stroke="#333" stroke-width="7"/>
+      <circle cx="35" cy="40" r="5" fill="#333"/>
+      <circle cx="65" cy="40" r="5" fill="#333"/>
+      <path d="M30 62 Q50 80 70 62" fill="none" stroke="#333" stroke-width="7" stroke-linecap="round"/>
+    </svg>
+  </div>
+</body>
+</html>
